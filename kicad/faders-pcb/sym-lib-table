@@ -1,0 +1,11 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "Waveshare_Core2350B2")(type "KiCad")(uri "${KIPRJMOD}/../libraries/symbols/Waveshare_Core2350B2.kicad_sym")(options "")(descr ""))
+	(lib (name "EasyEDA_Lib")(type "EasyEDA (JLCEDA) Pro")(uri "${KIPRJMOD}/../libraries/easyeda/EasyEDA_Lib.elibz")(options "")(descr ""))
+	(lib (name "PCM_SL_Capacitors")(type "KiCad")(uri "${KIPRJMOD}/../libraries/symbols/SL_Capacitors.kicad_sym")(options "")(descr ""))
+	(lib (name "PCM_SL_Devices")(type "KiCad")(uri "${KIPRJMOD}/../libraries/symbols/SL_Devices.kicad_sym")(options "")(descr ""))
+	(lib (name "PCM_SL_Resistors")(type "KiCad")(uri "${KIPRJMOD}/../libraries/symbols/SL_Resistors.kicad_sym")(options "")(descr ""))
+	(lib (name "PCM_SparkFun-Capacitor")(type "KiCad")(uri "${KIPRJMOD}/../libraries/symbols/SparkFun-Capacitor.kicad_sym")(options "")(descr ""))
+	(lib (name "PCM_SparkFun-LED")(type "KiCad")(uri "${KIPRJMOD}/../libraries/symbols/SparkFun-LED.kicad_sym")(options "")(descr ""))
+	(lib (name "easyeda2kicad")(type "KiCad")(uri "${KIPRJMOD}/../libraries/symbols/easyeda2kicad.kicad_sym")(options "")(descr ""))
+)
