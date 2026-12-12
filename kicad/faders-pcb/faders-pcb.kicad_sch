@@ -4,6 +4,12 @@
 	(generator_version "9.0")
 	(uuid "a5b24c4b-644b-402b-bf4f-e0e1d11e7beb")
 	(paper "A3")
+	(title_block
+		(title "Faders Board")
+		(date "2026-12-12")
+		(company "Made by Danji_K")
+		(comment 4 "Main Faders Board for the FADERPORT project")
+	)
 	(lib_symbols
 		(symbol "Connector_Generic:Conn_01x04"
 			(pin_names
@@ -13511,7 +13517,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x10_P2.54mm_Vertical"
 			(at 256.54 120.65 0)
 			(effects
 				(font

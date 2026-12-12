@@ -4390,13 +4390,13 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../libraries/3dmodels/Waveshare/Core2350B2.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 0 2.5)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
@@ -10261,7 +10261,7 @@
 			(remove_unused_layers no)
 			(net 1 "GND")
 			(pintype "passive")
-			(uuid "ff5d0d7d-7897-4885-abbd-6627eee9412c")
+			(uuid "92b73404-e4d3-4ade-a629-357c0d97ac94")
 		)
 		(pad "2" thru_hole circle
 			(at 0 4.5 270)
@@ -10281,7 +10281,7 @@
 			(remove_unused_layers no)
 			(net 51 "RESET")
 			(pintype "passive")
-			(uuid "2df79e11-98ec-498f-a20e-3c6512ef349f")
+			(uuid "0f82b5ed-26b9-4dc8-af2a-961806545889")
 		)
 		(embedded_fonts no)
 		(model "${KICAD9_3DMODEL_DIR}/Button_Switch_THT.3dshapes/SW_PUSH_6mm.step"
@@ -14100,7 +14100,7 @@
 			(uuid "e10160bf-e08d-4c1d-8097-d6d81262c0b6")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/EASYEDA_MODELS/SSOP-24_L8.7-W3.9-P0.64-LS6.0-BL-1.step"
+		(model "${KIPRJMOD}/../libraries/3dmodels/EasyEDA_Lib/SSOP-24_L8.7-W3.9-P0.64-LS6.0-BL-1.step"
 			(offset
 				(xyz 0 0 0)
 			)
