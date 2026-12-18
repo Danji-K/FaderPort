@@ -5,4 +5,5 @@
 	(lib (name "PCM_SparkFun-Capacitor")(type "KiCad")(uri "${KIPRJMOD}/../libraries/footprints/SparkFun-Capacitor.pretty")(options "")(descr ""))
 	(lib (name "PCM_SparkFun-LED")(type "KiCad")(uri "${KIPRJMOD}/../libraries/footprints/SparkFun-LED.pretty")(options "")(descr ""))
 	(lib (name "easyeda2kicad")(type "KiCad")(uri "${KIPRJMOD}/../libraries/footprints/easyeda2kicad.pretty")(options "")(descr ""))
+	(lib (name "CAP1188")(type "KiCad")(uri "${KIPRJMOD}/../libraries/footprints/CAP1188.pretty")(options "")(descr "Microchip CAP1188 QFN-24"))
 )

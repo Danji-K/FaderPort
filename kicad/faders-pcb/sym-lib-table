@@ -8,4 +8,5 @@
 	(lib (name "PCM_SparkFun-Capacitor")(type "KiCad")(uri "${KIPRJMOD}/../libraries/symbols/SparkFun-Capacitor.kicad_sym")(options "")(descr ""))
 	(lib (name "PCM_SparkFun-LED")(type "KiCad")(uri "${KIPRJMOD}/../libraries/symbols/SparkFun-LED.kicad_sym")(options "")(descr ""))
 	(lib (name "easyeda2kicad")(type "KiCad")(uri "${KIPRJMOD}/../libraries/symbols/easyeda2kicad.kicad_sym")(options "")(descr ""))
+	(lib (name "CAP1188")(type "KiCad")(uri "${KIPRJMOD}/../libraries/symbols/CAP1188.kicad_sym")(options "")(descr "Microchip CAP1188, LCSC C2652057"))
 )
